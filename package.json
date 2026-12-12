@@ -48,7 +48,7 @@
   },
   "dependencies": {
     "lowdb": "^5.0.5",
-    "mongodb": "^4.17.0",
+    "mongodb": "^7.9.0",
     "pg": "^8.8.0"
   }
 }
